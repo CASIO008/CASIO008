@@ -14,7 +14,7 @@
   <p style="margin: 0; font-weight: bold;">
     <img src="https://em-content.zobj.net/source/animated-noto-color-emoji/427/fire_1f525.gif" width="25px" />
     <img src="https://em-content.zobj.net/source/microsoft-teams/400/man-student_1f468-200d-1f393.png" width="25px" />
-    I'm a rising Junior, studying Computer Science from distance at <strong>USF (University of San Francisco)</strong>.
+    I'm a rising Junior, studying Software Engineering from distance at <strong>USF (University of San Francisco)</strong>.
   </p>
 </div>
 
@@ -27,7 +27,7 @@
   <p style="margin: 0;">
     <img src="https://em-content.zobj.net/source/animated-noto-color-emoji/427/high-voltage_26a1.gif" width="25px" />
     <strong>Fun fact:</strong> Between training neural networks, I enjoy chess. Challenge me on 
-    <a href="https://lichess.org/@/CASIO08" target="_blank" style="text-decoration: none;">
+    <a href="https://lichess.org/@/CASIO07" target="_blank" style="text-decoration: none;">
       Chess.com <img src="https://em-content.zobj.net/source/twitter/348/chess-pawn_265f-fe0f.png" height="20px">
     </a>.
   </p>
