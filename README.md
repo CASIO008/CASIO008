@@ -23,7 +23,7 @@
   👯 I'm always open to discussing new projects, creative ideas, and opportunities.
 </p>
 
-*Updated 31th July 2025*
+*Updated 09th December 2026*
 
 
 <h5 align="center">Language & Tools:</h5>
