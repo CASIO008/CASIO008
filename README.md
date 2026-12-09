@@ -23,16 +23,6 @@
   👯 I'm always open to discussing new projects, creative ideas, and opportunities.
 </p>
 
-<div style="background: #e7f5ff; padding: 10px; border-left: 5px solid #4dabf7; margin: 10px 0;">
-  <p style="margin: 0;">
-    <img src="https://em-content.zobj.net/source/animated-noto-color-emoji/427/high-voltage_26a1.gif" width="25px" />
-    <strong>Fun fact:</strong> Between training neural networks, I enjoy chess. Challenge me on 
-    <a href="https://lichess.org/@/CASIO08" target="_blank" style="text-decoration: none;">
-      Chess.com <img src="https://em-content.zobj.net/source/twitter/348/chess-pawn_265f-fe0f.png" height="20px">
-    </a>.
-  </p>
-</div>
-
 *Updated 31th July 2025*
 
 
